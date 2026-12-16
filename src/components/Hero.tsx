@@ -118,7 +118,7 @@ export default function Hero() {
 
         {/* Subheadline & Description */}
         <h2 className="text-xl md:text-3xl font-bold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple mb-8">
-          MERN Stack Web Developer
+          Software Developer
         </h2>
 
         <p className="max-w-2xl text-base md:text-lg text-zinc-400 leading-relaxed mb-12">

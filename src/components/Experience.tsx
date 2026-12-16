@@ -21,10 +21,23 @@ interface JobExperience {
 
 const experiences: JobExperience[] = [
   {
+    role: "Software Developer",
+    company: "Cordova Educational Solutions, Trivandrum, Kerala",
+    location: "Trivandrum, Kerala",
+    period: "Sept 2026 - Present",
+    type: "Job",
+    bullets: [
+      "Developed and maintained Deeniyat ERP + LMS, an integrated enterprise resource planning and learning management platform for educational institutions.",
+      "Built and enhanced the VKL Logistics and Transportation Management system to streamline fleet operations, shipment tracking, and dispatch workflows.",
+      "Engineered Motus Ride, an event management and guest travel coordination platform supporting end-to-end attendee transit and scheduling.",
+      "Collaborated across full-stack modules to deliver scalable, reliable features and maintain production-ready codebases.",
+    ],
+  },
+  {
     role: "MERN Stack Web Developer",
     company: "Tron Digital, Thrissur, Kerala",
     location: "Thrissur, Kerala",
-    period: "Aug 2024 - Present",
+    period: "Aug 2024 - Sept 2026",
     type: "Job",
     bullets: [
       "Developed and maintained scalable full-stack applications using the MERN stack across multiple UAE-based projects.",
@@ -146,20 +159,18 @@ export default function Experience() {
               return (
                 <div
                   key={exp.role + exp.company}
-                  className={`relative flex flex-col md:flex-row items-stretch ${
-                    isEven ? "md:flex-row-reverse" : ""
-                  }`}
+                  className={`relative flex flex-col md:flex-row items-stretch ${isEven ? "md:flex-row-reverse" : ""
+                    }`}
                   onMouseEnter={() => setHoveredIdx(idx)}
                   onMouseLeave={() => setHoveredIdx(null)}
                 >
                   {/* Timeline Badge Node */}
                   <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 z-20 flex items-center justify-center">
                     <motion.div
-                      className={`w-9 h-9 rounded-full border-2 flex items-center justify-center transition-colors duration-300 ${
-                        isHovered
+                      className={`w-9 h-9 rounded-full border-2 flex items-center justify-center transition-colors duration-300 ${isHovered
                           ? "bg-zinc-950 border-accent-cyan shadow-[0_0_12px_rgba(6,182,212,0.8)]"
                           : "bg-zinc-900 border-zinc-700"
-                      }`}
+                        }`}
                       animate={{ scale: isHovered ? 1.15 : 1 }}
                     >
                       {exp.type === "Education" ? (
@@ -184,11 +195,10 @@ export default function Experience() {
                       whileInView={{ opacity: 1, x: 0 }}
                       viewport={{ once: true, margin: "-100px" }}
                       transition={{ duration: 0.6, ease: "easeOut" }}
-                      className={`relative p-6 md:p-8 rounded-3xl glass-panel border-white/5 hover:border-white/10 transition-all duration-300 cursor-default bg-zinc-900/30 overflow-hidden ${
-                        isHovered
+                      className={`relative p-6 md:p-8 rounded-3xl glass-panel border-white/5 hover:border-white/10 transition-all duration-300 cursor-default bg-zinc-900/30 overflow-hidden ${isHovered
                           ? "shadow-2xl shadow-accent-cyan/5 border-accent-cyan/20 bg-zinc-900/50"
                           : ""
-                      }`}
+                        }`}
                     >
                       {/* Sub-glow behind card */}
                       <div className="absolute -inset-px bg-gradient-to-tr from-accent-purple/10 to-accent-cyan/10 opacity-0 group-hover:opacity-100 blur-md transition-opacity pointer-events-none -z-10" />
@@ -196,13 +206,12 @@ export default function Experience() {
                       {/* Header Info */}
                       <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
                         <span
-                          className={`text-[10px] tracking-widest font-black uppercase px-3 py-1 rounded-full border ${
-                            exp.type === "Education"
+                          className={`text-[10px] tracking-widest font-black uppercase px-3 py-1 rounded-full border ${exp.type === "Education"
                               ? "bg-accent-purple/10 text-accent-purple border-accent-purple/20"
                               : exp.type === "Internship"
                                 ? "bg-amber-400/10 text-amber-400 border-amber-400/20"
                                 : "bg-accent-cyan/10 text-accent-cyan border-accent-cyan/20"
-                          }`}
+                            }`}
                         >
                           {exp.type}
                         </span>

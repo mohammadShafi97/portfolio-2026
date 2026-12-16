@@ -132,15 +132,15 @@ export default function About() {
                 <strong className="text-white font-semibold">
                   Mohammad Shafi S
                 </strong>
-                , a dedicated MERN Stack Web Developer driven by solving complex
+                , a dedicated Software Developer driven by solving complex
                 logic challenges and engineering scalable, high-performance
                 backends. I thrive on translating intricate client problems into
                 robust, user-centric products.
               </p>
               <p>
-                Over the past 5+ years, I have honed my skills using{" "}
+                Over the past 5+ years, I have honed my skills in{" "}
                 <strong className="text-accent-cyan">
-                  MongoDB, Express.js, React.js, and Node.js
+                  Frontend Development, Backend Development and Database Management
                 </strong>
                 . I possess a proven track record of designing highly secure
                 RESTful APIs, integrating database transactions to preserve data
@@ -149,11 +149,7 @@ export default function About() {
               </p>
               <p>
                 My professional philosophy centers on continuous improvement.
-                From maximizing data-fetching efficiency by{" "}
-                <strong className="text-accent-purple">
-                  30-40% using React Query
-                </strong>{" "}
-                caching to scaling servers for over a thousand concurrent users,
+                From maximizing data-fetching efficiency caching to scaling servers for over a thousand concurrent users,
                 I build solutions that remain performant under load.
               </p>
             </div>

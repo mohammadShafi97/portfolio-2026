@@ -11,6 +11,8 @@ import {
   ShoppingBag,
   GraduationCap,
   Utensils,
+  Truck,
+  Car,
 } from "lucide-react";
 
 interface ProjectItem {
@@ -27,6 +29,78 @@ interface ProjectItem {
 }
 
 const projects: ProjectItem[] = [
+  {
+    title: "Deeniyat ERP + LMS",
+    description:
+      "Integrated Enterprise Resource Planning and Learning Management System for educational institutions.",
+    longDescription:
+      "A comprehensive ERP and LMS platform built for educational institutions to manage academics, student records, attendance, coursework, and administrative workflows with role-based access.",
+    tags: [
+      "PostgreSQL",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Redux",
+      "JWT Auth",
+    ],
+    features: [
+      "Unified ERP and LMS modules for student management, coursework, and academic tracking.",
+      "Secure role-based authentication and session handling powered by JWT tokens.",
+      "Centralized state management with Redux and relational data modeling in PostgreSQL.",
+    ],
+    gradient: "from-[#06b6d4] to-[#3b82f6]",
+    icon: <GraduationCap className="w-8 h-8 text-white" />,
+    image: "/deeniyat.jpg",
+    liveUrl: "https://deeniyat-dev.technoalliance.ae/"
+  },
+  {
+    title: "VKL Logistics & Transportation Management",
+    description:
+      "End-to-end fleet, shipment, and transportation management platform.",
+    longDescription:
+      "A full-stack logistics and transportation management system designed to coordinate fleet operations, shipment tracking, dispatch scheduling, and operational reporting.",
+    tags: [
+      "PostgreSQL",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Redux",
+      "JWT Auth",
+    ],
+    features: [
+      "Fleet dispatch, route scheduling, and shipment status tracking workflows.",
+      "Relational PostgreSQL backend for reliable trip, vehicle, and operational records.",
+      "Protected multi-role dashboards using JWT authentication and Redux state management.",
+    ],
+    gradient: "from-[#10b981] to-[#0891b2]",
+    icon: <Truck className="w-8 h-8 text-white" />,
+    liveUrl: "https://vkl-beta.technoalliance.ae/",
+    image: "/vkl.jpg",
+  },
+  {
+    title: "Motus Ride",
+    description:
+      "Event management and guest travel coordination platform.",
+    longDescription:
+      "An event management and guest travel platform built to streamline attendee transit, vehicle assignments, and itinerary scheduling for corporate and large-scale events.",
+    tags: [
+      "PostgreSQL",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Redux",
+      "JWT Auth",
+    ],
+    features: [
+      "End-to-end guest travel scheduling, pickup/drop-off coordination, and event logistics.",
+      "Predictable client-side state synchronization with Redux across booking and dispatch views.",
+      "Secure API endpoints backed by PostgreSQL and JWT token authentication.",
+    ],
+    gradient: "from-[#8b5cf6] to-[#ec4899]",
+    liveUrl: "https://motus-ride.technoalliance.ae/",
+    icon: <Car className="w-8 h-8 text-white" />,
+    image: "/motus.jpg",
+  },
   {
     title: "Intermine Solutions",
     description:

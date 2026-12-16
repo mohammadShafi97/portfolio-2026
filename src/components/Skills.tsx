@@ -28,6 +28,7 @@ const skillCategories: SkillCategory[] = [
       { name: "Next.js", level: "Advanced" },
       { name: "Tailwind CSS", level: "Expert" },
       { name: "Redux Toolkit", level: "Advanced" },
+      { name: "React Query", level: "Advanced" },
     ],
   },
   {
@@ -39,7 +40,9 @@ const skillCategories: SkillCategory[] = [
       { name: "Express.js", level: "Expert" },
       { name: "REST APIs", level: "Expert" },
       { name: "Python", level: "Intermediate" },
-      { name: "SQL", level: "Intermediate" },
+      { name: "Nest JS", level: "Advanced" },
+      { name: "Socket IO", level: "Advanced" },
+      { name: "JWT, OAuth", level: "Advanced" },
     ],
   },
   {
@@ -49,9 +52,11 @@ const skillCategories: SkillCategory[] = [
     skills: [
       { name: "MongoDB", level: "Expert" },
       { name: "Mongoose ODM", level: "Expert" },
-      { name: "PostgreSQL", level: "Intermediate" },
+      { name: "PostgreSQL", level: "Advanced" },
       { name: "Aggregation Pipelines", level: "Advanced" },
       { name: "Database Transactions", level: "Advanced" },
+      { name: "SQL", level: "Advanced" },
+      { name: "Supabase/Prisma", level: "Advanced" },
     ],
   },
   {
@@ -61,10 +66,11 @@ const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Git & GitHub", level: "Advanced" },
       { name: "GitHub Actions (CI/CD)", level: "Intermediate" },
-      { name: "AWS EC2 Deploys", level: "Intermediate" },
-      { name: "Postman API Testing", level: "Expert" },
-      { name: "Socket.io", level: "Advanced" },
-      { name: "Supabase / Prisma", level: "Intermediate" },
+      { name: "AWS", level: "Intermediate" },
+      { name: "Postman", level: "Expert" },
+      { name: "Docker", level: "Advanced" },
+      { name: "Agentic Engineering", level: "Advanced" },
+      { name: "Claude Code / Gemini / Codex Agents", level: "Advanced" },
     ],
   },
 ];
@@ -76,7 +82,7 @@ export default function Skills() {
       <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-radial from-accent-purple/5 to-transparent filter blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        
+
         {/* Section Header */}
         <div className="mb-16 md:mb-24 text-center">
           <motion.div
@@ -114,12 +120,12 @@ export default function Skills() {
             >
               {/* Backglow layer on hover */}
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-zinc-900 to-zinc-950 -z-10" />
-              
+
               {/* Glowing corner glow */}
               <div className="absolute -inset-px rounded-3xl bg-gradient-to-tr from-accent-purple/0 via-transparent to-accent-cyan/0 group-hover:from-accent-purple/10 group-hover:to-accent-cyan/15 opacity-0 group-hover:opacity-100 blur-sm transition-all duration-500 -z-10" />
 
               <div className="bg-[#0b0f19]/80 rounded-[23px] p-6 md:p-8 h-full backdrop-blur-md">
-                
+
                 {/* Category Header */}
                 <div className="flex items-center gap-4 mb-8">
                   <div className={`p-3.5 rounded-2xl bg-gradient-to-br ${category.color} text-white shadow-lg shadow-black/40`}>
